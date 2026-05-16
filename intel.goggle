@@ -1,0 +1,124 @@
+! name: Cybersec Research Reading List
+! description: Curated cybersec research blogs, CVE feeds, and bug bounty disclosures
+! public: true
+! author: luidpivetta
+! avatar: $shape=circle
+! description-pt: Lista curada de pesquisa em cybersec
+
+! ============================================================
+! Tier 1 — boost=2 (high actionable density)
+! ============================================================
+$boost=2,site=blog.assetnote.io
+$boost=2,site=starlabs.sg
+$boost=2,site=portswigger.net
+$boost=2,site=securitylabs.datadoghq.com
+$boost=2,site=isc.sans.edu
+$boost=2,site=feeds.feedburner.com
+$boost=2,site=labs.watchtowr.com
+$boost=2,site=simonwillison.net
+$boost=2,site=elttam.com
+$boost=2,site=research.jfrog.com
+$boost=2,site=unit42.paloaltonetworks.com
+$boost=2,site=wiz.io
+$boost=2,site=stepsecurity.io
+$boost=2,site=krebsonsecurity.com
+$boost=2,site=blog.oversecured.com
+$boost=2,site=projectzero.google
+
+! ============================================================
+! Tier 2 — boost=1 (research denso, cadência menor)
+! ============================================================
+$boost=1,site=troyhunt.com
+$boost=1,site=github.com
+$boost=1,site=msrc.microsoft.com
+$boost=1,site=blog.doyensec.com
+$boost=1,site=lakera.ai
+$boost=1,site=zhero-web-sec.github.io
+$boost=1,site=ysamm.com
+$boost=1,site=blog.stratumsecurity.com
+$boost=1,site=samcurry.net
+$boost=1,site=connormcgarr.github.io
+$boost=1,site=trendmicro.com
+$boost=1,site=medium.com
+$boost=1,site=intrigus.org
+$boost=1,site=hiddenlayer.com
+$boost=1,site=anthropic.com
+$boost=1,site=synacktiv.com
+$boost=1,site=sean.heelan.io
+$boost=1,site=genai.owasp.org
+$boost=1,site=snyk.io
+$boost=1,site=zerodayinitiative.com
+$boost=1,site=github.blog
+$boost=1,site=approov.io
+$boost=1,site=bugs.xdavidhu.me
+$boost=1,site=mdsec.co.uk
+$boost=1,site=windows-internals.com
+$boost=1,site=pentester.land
+$boost=1,site=arxiv.org
+$boost=1,site=research.securitum.com
+$boost=1,site=swarm.ptsecurity.com
+$boost=1,site=labs.snyk.io
+$boost=1,site=blog.slonser.info
+$boost=1,site=cloud.google.com
+$boost=1,site=securelist.com
+$boost=1,site=tenable.com
+$boost=1,site=rhinosecuritylabs.com
+$boost=1,site=blog.ostorlab.co
+$boost=1,site=talosintelligence.com
+$boost=1,site=research.checkpoint.com
+$boost=1,site=blog.orange.tw
+$boost=1,site=joaxcar.com
+$boost=1,site=itm4n.github.io
+$boost=1,site=hackthebox.com
+$boost=1,site=hackerone.com
+$boost=1,site=secfault-security.com
+$boost=1,site=promptfoo.dev
+$boost=1,site=security.lauritz-holtmann.de
+$boost=1,site=atredis.com
+$boost=1,site=jub0bs.com
+$boost=1,site=hacktus.tech
+$boost=1,site=orca.security
+$boost=1,site=news.sophos.com
+$boost=1,site=practical-devsecops.com
+$boost=1,site=blog.ret2.io
+$boost=1,site=androidoffsec.withgoogle.com
+$boost=1,site=rtx.meta.security
+$boost=1,site=spaceraccoon.dev
+
+! ============================================================
+! Tier 3 — sem boost explícito (resultados naturais já cobrem)
+! ============================================================
+! site=matteomalvica.com  # T3 (no boost)
+! site=0x434b.dev  # T3 (no boost)
+! site=jprx.io  # T3 (no boost)
+! site=accessvector.net  # T3 (no boost)
+! site=null-byte.wonderhowto.com  # T3 (no boost)
+! site=little-canada.org  # T3 (no boost)
+! site=darknavy.org  # T3 (no boost)
+! site=blog.isosceles.com  # T3 (no boost)
+! site=schneier.com  # T3 (no boost)
+! site=labs.taszk.io  # T3 (no boost)
+! site=podcast.darknetdiaries.com  # T3 (no boost)
+! site=nhimg.org  # T3 (no boost)
+! site=blog.dfsec.com  # T3 (no boost)
+! site=hackersploit.org  # T3 (no boost)
+! site=kaist-hacking.github.io  # T3 (no boost)
+! site=blog.mozilla.org  # T3 (no boost)
+! site=a13xp0p0v.github.io  # T3 (no boost)
+! site=aivillage.org  # T3 (no boost)
+! site=shielder.it  # T3 (no boost)
+! site=secret.club  # T3 (no boost)
+! site=oddsolutions.github.io  # T3 (no boost)
+! site=security.apple.com  # T3 (no boost)
+! site=blog.trailofbits.com  # T3 (no boost)
+! site=guidovranken.com  # T3 (no boost)
+! site=microsoftedge.github.io  # T3 (no boost)
+! site=grahamcluley.com  # T3 (no boost)
+
+! ============================================================
+! Discard — noise / Skip tier
+! ============================================================
+$discard,site=stackoverflow.com
+$discard,site=reddit.com
+$discard,site=quora.com
+$discard,site=usom.gov.tr
